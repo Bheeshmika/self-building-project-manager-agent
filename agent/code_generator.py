@@ -1,4 +1,3 @@
-# filepath: a:\Timepass\self-building-project-manager-agent\agent\code_generator.py
 import os
 import re
 import json
